@@ -1,1 +1,0 @@
-Crosstable is a package designed to describe datasets easily.
