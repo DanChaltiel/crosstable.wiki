@@ -83,11 +83,9 @@ There are many ways to select variables: with names, character vector, `tidysele
 
 ## HTML printing
 
-This might be good enough for a preview, but printing a table to the console has never been the greatest thing to visualize tables, especially in a vignette like this one.
+This might be good enough for a preview, but printing a table to the console has never been the greatest thing to visualize tables, especially in a vignette like this one. 
 
-Fortunately, you can use the `as_flextable` function to turn any `crosstable` into a HTML, ready-to-print table, which will be automatically displayed in the Viewer if your are using RStudio. 
-
-
+Fortunately, you can use the `as_flextable` function to turn any `crosstable` into a HTML, ready-to-print table, which will be automatically displayed in the Viewer if your are using RStudio. Note that the output is prettier inside RStudio viewer pane or in MS Word, rather than in this wiki, as it should have borders.
 
 ```r
 crosstable(mtcars2, mpg, cyl, by=am) %>% 
