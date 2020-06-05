@@ -12,6 +12,10 @@ This wiki will reproduce the vignettes:
 * [Reporting](https://github.com/DanChaltiel/crosstable/wiki/Reporting) (`vignette("crosstable-report")`)
 
 
+## Troubleshooting
+
+* For any installation problem, try installing dependencies manually (see [this page](https://github.com/DanChaltiel/crosstable/wiki/Installation-problems))
+* For any other error, fille a bug report in [Issues](https://github.com/DanChaltiel/crosstable/issues).
 
 ## Acknowledgement
 `crosstable` is a rewrite of the awesome [`biostat2` package](https://github.com/eusebe/biostat2) written by David Hajage. The user interface is quite different but the concept is the same.
