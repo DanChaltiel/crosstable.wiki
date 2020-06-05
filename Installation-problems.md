@@ -6,7 +6,9 @@ install.packages("devtools")
 devtools::install_github("DanChaltiel/crosstable")
 ```
 
+This code will probably ask for updates. While it is a good idea to update all packages frequently, this update routine might fail. If it does fail, try to choose "3" (None) so it will install `crosstable` without updating dependencies.
 
+If the package still does not work, try installing dependencies manually:
 
 ```r
 install.packages("rlang")
@@ -27,3 +29,5 @@ install.packages("flextable")
 install.packages("nortest")
 install.packages("lifecycle")
 ```
+
+If none of this works, please create an [Issue](https://github.com/DanChaltiel/crosstable/issues) with the error message and the maximum of information.
