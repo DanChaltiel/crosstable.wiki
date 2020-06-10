@@ -5,6 +5,8 @@ install.packages("devtools")
 devtools::install_github("DanChaltiel/crosstable")
 ```
 
+If none of the solutions described here worked, please create an [Issue](https://github.com/DanChaltiel/crosstable/issues) with the error message and the maximum of information.
+
 ### Asking for source compilation 
 
 If the installer asks:
@@ -53,7 +55,3 @@ This error can happen on Mac. I have no clue on how to correct it. If you experi
 > `* restoring previous ‘/Library/Frameworks/R.framework/Versions/3.6/Resources/library/systemfonts’`
 > `Error: Failed to install 'crosstable' from GitHub:`
 >   `(converted from warning) installation of package ‘systemfonts’ had non-zero exit status`
-
-
-
-If none of this works, please create an [Issue](https://github.com/DanChaltiel/crosstable/issues) with the error message and the maximum of information.
