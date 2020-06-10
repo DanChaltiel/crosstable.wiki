@@ -16,7 +16,19 @@ If the installer asks:
 Try first with "no", and then with "yes" if it fails.
 
 ### Asking for updates
-This code will probably ask for updates. While it is a good idea to update all packages frequently, this update routine might fail. If it does fail, try to choose "3" (None) so it will install `crosstable` without updating dependencies.
+
+This code will probably ask for updates: 
+> `These packages have more recent versions available.`
+> `It is recommended to update all of them.`
+> `Which would you like to update?`
+
+> `1: All                                `
+> `2: CRAN packages only                 `
+> `3: None                               `
+> `4: vctrs       (0.3.0 -> 0.3.1) [CRAN]`
+> `5: systemfonts (0.2.2 -> 0.2.3) [CRAN]`
+
+While it is a good idea to update all packages frequently, this update routine might fail. If it does fail, try to choose `3: None` so it will install `crosstable` without updating dependencies.
 
 If the package still does not work, you can try installing/updating dependencies manually. First, install/update `dplyr` as version 1.0.0+ is mandatory:
 
