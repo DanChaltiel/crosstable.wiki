@@ -1,14 +1,28 @@
-## Installation
-
+### Normal installation
 Normal installation should goes like this:
 ```r
 install.packages("devtools")
 devtools::install_github("DanChaltiel/crosstable")
 ```
 
+### Asking for source compilation 
+
+If the installer asks:
+
+> Do you want to install from sources the package which needs compilation? (Yes/no/cancel)
+
+Try first with "no", and then with "yes" if it fails.
+
+### Asking for updates
 This code will probably ask for updates. While it is a good idea to update all packages frequently, this update routine might fail. If it does fail, try to choose "3" (None) so it will install `crosstable` without updating dependencies.
 
-If the package still does not work, try installing dependencies manually:
+If the package still does not work, you can try installing/updating dependencies manually. First, install/update `dplyr` as version 1.0.0+ is mandatory:
+
+```r
+install.packages("dplyr")
+```
+
+This should do, but if it is still failing, you can try installing the other dependencies:
 
 ```r
 install.packages("rlang")
@@ -29,5 +43,17 @@ install.packages("flextable")
 install.packages("nortest")
 install.packages("lifecycle")
 ```
+
+### On Mac
+
+This error can happen on Mac. I have no clue on how to correct it. If you experience it, please create an [Issue](https://github.com/DanChaltiel/crosstable/issues) with the actual error message and the result of `sessionInfo()`.
+
+> `ERROR: configuration failed for package ‘systemfonts’`
+> `* removing ‘/Library/Frameworks/R.framework/Versions/3.6/Resources/library/systemfonts’`
+> `* restoring previous ‘/Library/Frameworks/R.framework/Versions/3.6/Resources/library/systemfonts’`
+> `Error: Failed to install 'crosstable' from GitHub:`
+>   `(converted from warning) installation of package ‘systemfonts’ had non-zero exit status`
+
+
 
 If none of this works, please create an [Issue](https://github.com/DanChaltiel/crosstable/issues) with the error message and the maximum of information.
